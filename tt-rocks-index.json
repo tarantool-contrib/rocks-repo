@@ -81,6 +81,32 @@
             "size": 8659753
           }
         ]
+      },
+      "0.2.0-1": {
+        "rockspec": {
+          "url": "https://github.com/tarantool-contrib/rocks-repo/releases/download/wasm-0.2.0-1/wasm-0.2.0-1.rockspec",
+          "sha256": "e7b50998094516ab16d1cf9666c4389dfafe0adaf5dd4de69ff1364721183375"
+        },
+        "artifacts": [
+          {
+            "arch": "linux-aarch64",
+            "url": "https://github.com/tarantool-contrib/rocks-repo/releases/download/wasm-0.2.0-1/wasm-0.2.0-1.linux-aarch64.rock",
+            "sha256": "505f0074d12d1a5bd875999b6f70861d1c0bf60edf05b5b876e8110defc8692f",
+            "size": 8696566
+          },
+          {
+            "arch": "linux-x86_64",
+            "url": "https://github.com/tarantool-contrib/rocks-repo/releases/download/wasm-0.2.0-1/wasm-0.2.0-1.linux-x86_64.rock",
+            "sha256": "6bb1a247d4320d80b53e2fbb41be2b0a687640ae705325d21308f6b734bdcc26",
+            "size": 9957762
+          },
+          {
+            "arch": "macosx-aarch64",
+            "url": "https://github.com/tarantool-contrib/rocks-repo/releases/download/wasm-0.2.0-1/wasm-0.2.0-1.macosx-aarch64.rock",
+            "sha256": "ae56db90ed6f0a817570dd203ce94bd1615b8fe670647558c72f86ff17de0935",
+            "size": 8329058
+          }
+        ]
       }
     }
   }
