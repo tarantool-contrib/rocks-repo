@@ -181,7 +181,7 @@ jobs:
 
   # The wasm versions built from source at their tag, on each target of
   # wasm/targets.json, the way tarantool-wasm-rs builds its own releases
-  # (build-linux.yaml, test-macos.yaml): Linux in the CentOS 8 container of
+  # (release.yml, macos.yml): Linux in the CentOS 8 container of
   # packpack, for glibc 2.28, macOS on the runner.
   build-wasm:
     name: Build wasm ${{ matrix.version }} ${{ matrix.arch }}
@@ -233,7 +233,7 @@ jobs:
           # .cargo/config.toml.
           rustflags: ""
 
-      - uses: ./.github/actions/wit-setup
+      - uses: ./.github/actions/setup-wit
 
       - name: Build
         run: |
